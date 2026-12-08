@@ -1,0 +1,10 @@
+.env
+.env.*
+tests/
+storage/logs/*
+database/*.sqlite
+.phpunit*
+jalankan-aplikasi.bat
+hentikan-aplikasi.bat
+README.md
+public/images/login-reference.jpg
